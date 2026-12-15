@@ -47,4 +47,53 @@ done
 <img width="982" height="1120" alt="image" src="https://github.com/user-attachments/assets/ffa797c0-2ab7-4006-96bf-29a294bdb7cd" />
 
 ### Ül 13-6
+```
+#!/bin/bash
 
+aste () {
+  tulemus=1
+  loendur=0
+
+  while [ $loendur -lt $2 ];
+  do
+    tulemus=$(($tulemus * $1))
+    loendur=$(($loendur + 1))
+  done
+
+  echo "$tulemus"
+}
+
+vastus=$(aste 9 5)
+echo "$vastus"
+```
+
+
+<img width="958" height="1123" alt="image" src="https://github.com/user-attachments/assets/24864332-ba1a-447f-b772-ec9cb454107d" />
+
+### Ül 13-7
+Promt:
+
+
+<img width="952" height="1125" alt="image" src="https://github.com/user-attachments/assets/bca369eb-71a7-4b60-b745-7cc41a035ba1" />
+
+Lahendus:
+
+
+<img width="949" height="1122" alt="image" src="https://github.com/user-attachments/assets/49ade20d-e486-4c6e-bc8a-2ac1b2ff2cbb" />
+<img width="955" height="1123" alt="image" src="https://github.com/user-attachments/assets/cf7846c0-a1be-4725-961b-7dd670b48a92" />
+<img width="951" height="1128" alt="image" src="https://github.com/user-attachments/assets/720d5011-d139-4d8a-b102-5088ab58243e" />
+
+### Ül 13-8
+
+<img width="955" height="1126" alt="image" src="https://github.com/user-attachments/assets/f4cafa10-3572-414f-80bd-be9fed39a6fe" />
+
+### Ül 13-9
+
+Mudeli vastus:
+
+
+<img width="958" height="1126" alt="image" src="https://github.com/user-attachments/assets/207c0a09-0084-4015-9fbd-c1c4bbc7d1dc" />
+
+Edukas käivitamine:
+
+<img width="957" height="1123" alt="image" src="https://github.com/user-attachments/assets/81de8722-05db-443f-b522-4d6de644ce5b" />

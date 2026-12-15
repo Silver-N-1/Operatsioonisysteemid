@@ -1,5 +1,7 @@
 ## Praktikum 13
 
+Selles praktikumis sain ülevaate Linuxi käsureaskriptide loomisest. Lisaks sai skripte parandada kasutades _shellcheck_'i ning ka luua skripte kasutades lokaalset ai-d.
+
 ### Ül 13-3
 ```
 #!/bin/sh

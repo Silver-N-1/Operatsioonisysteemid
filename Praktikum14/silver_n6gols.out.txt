@@ -1,0 +1,70 @@
+﻿0.	18:23:19.784	ALGUS:	Aeg: kolmapäev 12.16.2026 18:23 +02:00
+*.	18:23:19.794	TEHTUD:	10
+
+
+1.	18:23:19.875	INFO:	Host: Nogols-W11, Powershell version: 5.1.26100.7920, OS Versioon: 10.0.26200 
+
+
+2.	18:23:19.907	Võrk:	IP: 10.0.2.15 fe80::fed4:82fb:5ddc:9fe4 fd17:625c:f037:2:b36d:5acf:8464:746 fd17:625c:f037:2:29e5:eead:4bad:cd3
+Mask: 255.255.255.0 64 64 128, VaikeLüüs: 10.0.2.2, DHCP: True, MAC: 08:00:27:30:FF:43 
+
+
+3.	18:23:20.880	Arvuti kirjeldus:	Protsessori kirjeldus: Intel(R) Core(TM) Ultra 5 325, RAM: 3.99 GB 
+
+
+4.	18:23:20.905	Graafikakaart:	Nimi: VirtualBox Graphics Adapter (WDDM), Draiveri versioon: 7.2.16.24877, 
+Draiveri kuupäev: 20260813000000.000000-000, Ekraani eraldusvõime: 990 x 999 x 4294967296 colors
+
+
+5.	18:23:20.999	Kõvakettad:	Partitsioonitabel: GPT, Kogumaht: 64 GB, C:-ketta vaba ruum: 26.96 GB
+
+
+6.	18:23:21.482	PCI-siinil draiverite info:
+
+Description                          DriverProviderName DriverVersion  
+-----------                          ------------------ -------------  
+CPU to PCI Bridge                    Microsoft          10.0.26100.1150
+High Definition Audio Controller     Microsoft          10.0.26100.7920
+Intel(R) PRO/1000 MT Desktop Adapter Microsoft          8.4.13.0       
+PCI to ISA Bridge                    Microsoft          10.0.26100.1150
+Standard SATA AHCI Controller        Microsoft          10.0.26100.7920
+USB xHCI Compliant Host Controller   Microsoft          10.0.26100.7920
+VirtualBox Graphics Adapter (WDDM)   Oracle Corporation 7.2.16.24877   
+VirtualBox Guest Device              Oracle Corporation 7.2.16.24877   
+
+
+7.	18:23:21.544	Kasutajad:
+
+Name               Description                                                                                     LocalAccount Disabled
+----               -----------                                                                                     ------------ --------
+Administrator      Built-in account for administering the computer/domain                                                  True     True
+DefaultAccount     A user account managed by the system.                                                                   True     True
+Guest              Built-in account for guest access to the computer/domain                                                True     True
+Silver                                                                                                                     True    False
+Silver-tava                                                                                                                True    False
+tootaja1                                                                                                                   True    False
+tootaja2                                                                                                                   True    False
+WDAGUtilityAccount A user account managed and used by the system for Windows Defender Application Guard scenarios.         True     True
+ylemus                                                                                                                     True    False
+
+
+8.	18:23:21.560	Protsesside arv:	Käimasolevate protsesside arv: 154 
+
+
+9.	18:23:21.577	Protsessid:
+
+ProcessName           Id StartTime          
+-----------           -- ---------          
+dllhost             9592 16.12.2026 18:23:15
+svchost            10976 16.12.2026 18:20:49
+smartscreen         8228 16.12.2026 18:18:17
+SearchFilterHost    6232 16.12.2026 18:18:10
+WmiPrvSE            2920 16.12.2026 18:18:10
+SearchProtocolHost  2056 16.12.2026 18:16:46
+RuntimeBroker       5060 16.12.2026 17:55:16
+backgroundTaskHost  7140 16.12.2026 17:55:15
+SystemSettings      7632 16.12.2026 17:42:57
+MoNotificationUx    2188 16.12.2026 17:30:02
+
+
+10.	18:23:21.633	Kuupäev:	16.12.2026 18:23:21.633

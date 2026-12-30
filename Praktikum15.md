@@ -1,6 +1,6 @@
 ## Praktikum 15
 
-Praktikumis sai loodud Microsoft Azure'i keskkonnas virtuaalmasin. Täpsemalt Windows 11 Pro (versioon 25H2) virtuaalmasina, mis siis asub pilves. Ühendab sellega üle võrgu ning paigaldab sinna ka WSL-i (Windows Subsystem for Linux). Lõpus sai ka ära proovida, internetis leiduvad "quick-fix'i" <code>sudo rm -rf /*</code> ja muud.
+Praktikumis sai loodud Microsoft Azure'i keskkonnas virtuaalmasin. Täpsemalt Windows 11 Pro (versioon 25H2) virtuaalmasina, mis siis asub pilves. Ühendab sellega üle võrgu ning paigaldab sinna ka WSL-i (Windows Subsystem for Linux). Lõpus sai ka ära proovida, internetis leiduvad "quick-fix'i" <code>sudo rm -rf /*</code> ja muud. Praktikumi alguses läks nimede panemine sassi, mida alles märkasin kuskil praktikumi keskel, ja mõnes kohas on nime esitusviis praktikumi juhendist erinev.
 
 ### Ül 15-1
 
